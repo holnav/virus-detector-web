@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """abuse.ch MalwareBazaar 에서 최근 악성코드 SHA-256 목록을 받아 data/hashes.txt 의 auto 구역을 갱신한다.
 
-GitHub Actions(.github/workflows/update-hashes.yml) 가 매일 실행한다.
-abuse.ch 가 인증 키를 요구하면 저장소 Secrets 에 ABUSE_CH_AUTH_KEY 를 등록하면 된다.
+자동으로 실행되지 않으므로 필요할 때 직접 실행한다: python3 scripts/update_hashes.py
+abuse.ch 가 인증 키를 요구하면 환경 변수 ABUSE_CH_AUTH_KEY 로 넘긴다.
 """
 import os
 import sys
